@@ -164,3 +164,8 @@ Extend the analysis with new visualizations.
 Add filters or interactive widgets to the Streamlit app.
 
 Share improvements via Pull Requests.
+
+ # You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8502
+  Network URL: http://192.168.0.104:8502

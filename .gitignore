@@ -10,3 +10,5 @@ __pycache__/
 
 # Ignore virtual environments
 venv/
+# Ignore the metadata.csv dataset
+ metadata_sample.csv
