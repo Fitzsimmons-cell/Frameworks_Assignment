@@ -1,6 +1,12 @@
-# Ignore dataset files
+# Ignore the large original dataset
 metadata.csv
-metadata_sample.csv
 
-# Ignore all CSV files
-# *.csv
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore virtual environments
+venv/
