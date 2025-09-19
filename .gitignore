@@ -1,0 +1,6 @@
+# Ignore dataset files
+metadata.csv
+metadata_sample.csv
+
+# Ignore all CSV files
+# *.csv
